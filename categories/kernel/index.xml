@@ -53,6 +53,16 @@ iio: humidity: am2315: add support for am2320
 dt-bindings: trivial-devices: add Aosong AM2315 and AM2320 chips
 &lt;/code&gt;&lt;/pre&gt;&lt;p&gt;&lt;strong&gt;Note&lt;/strong&gt;: Commit hashes were removed for the sake of redability.&lt;/p&gt;
 &lt;p&gt;Currently, I am working in a &lt;a href=&#34;https://lore.kernel.org/all/cover.1788711082.git.nico.antinori.7@gmail.com/&#34;&gt;DRM driver for the CH1115 controller&lt;/a&gt;, a simple driver, but that requires dealing with different subsystems (i2c, DRM) and different kernel APIs.&lt;/p&gt;
+&lt;h1 id=&#34;after-graduation-update-december-2026&#34;&gt;After graduation (update December 2026)&lt;/h1&gt;
+&lt;p&gt;After graduating in October, I continued going to the office hours meets until the end of the program in mid December. Graduating does not mean the end of the journey, in fact, is the very beginning and in those meets there are always very interesting discussions or someone brings up a problem I haven&amp;rsquo;t encountered before.&lt;/p&gt;
+&lt;p&gt;In this period, I contributed with six more patches (at the moment of writing this, the oldest one is already in &lt;code&gt;mainline&lt;/code&gt; and the rest in &lt;code&gt;linux-next&lt;/code&gt;).&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;rust: bitmap: kunit: uncomment owned_bitmap_out_of_bounds panic case
+rust: kunit: allow same test name with different #[cfg(...)]
+rust: kunit: add #[should_panic] support
+rust: platform: remove TryFrom&amp;lt;&amp;amp;Device&amp;gt; implementation for &amp;amp;platform::Device
+rust: pci: remove TryFrom&amp;lt;&amp;amp;Device&amp;gt; implementation for &amp;amp;pci::Device
+rust: i2c: remove TryFrom&amp;lt;&amp;amp;Device&amp;gt; implementation for &amp;amp;I2cClient
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;So, if you are part of the mentorship and graduate earlier, I recommend you to continue going to the meetings. There&amp;rsquo;s always something new to learn and you can not only learn from the mentors but from your peers too.&lt;/p&gt;
 &lt;h1 id=&#34;conclusion&#34;&gt;Conclusion&lt;/h1&gt;
 &lt;p&gt;I had a really good experience going through this program. The chance of being part of the kernel community and being able to contribute to such an important project is priceless to me.&lt;/p&gt;
 &lt;p&gt;I am very grateful to my mentors &lt;a href=&#34;https://www.shuahkhan.com/&#34;&gt;Shuah Khan&lt;/a&gt;, &lt;a href=&#34;https://brighamcampbell.com/&#34;&gt;Brigham Campbell&lt;/a&gt; and &lt;a href=&#34;https://koolstra.xyz/&#34;&gt;Jori Koolstra&lt;/a&gt; for all the patience and guidance. The program definitely made things easier, seeing people struggling with the same things as I, and having mentors to help with those struggles and the general process of becoming a kernel developer is highly encouraging. Thanks to them and the program I achieved my long time goal of contributing to the Linux kernel.&lt;/p&gt;
