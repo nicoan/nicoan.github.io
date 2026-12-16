@@ -176,5 +176,7 @@
     <loc>https://nicoan.net/about/</loc>
   </url><url>
     <loc>https://nicoan.net/blog/</loc>
+  </url><url>
+    <loc>https://nicoan.net/kernel-contributions/</loc>
   </url>
 </urlset>

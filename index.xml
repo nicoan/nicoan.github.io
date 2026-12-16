@@ -2136,5 +2136,13 @@ misuse without sacrificing its benefits. As web3 enthusiasts and developers this
       <description>archives</description>
       <content:encoded></content:encoded>
     </item>
+    <item>
+      <title>Linux Kernel Contributions</title>
+      <link>https://nicoan.net/kernel-contributions/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://nicoan.net/kernel-contributions/</guid>
+      <description></description>
+      <content:encoded></content:encoded>
+    </item>
   </channel>
 </rss>
